@@ -1,6 +1,6 @@
 # Sales-Customer-Product-Insights
 
-Sales Analytics : Sales-Customer-Product Insights Dashboard
+📈 Sales Analytics : Sales-Customer-Product Insights Dashboard
 This Project focuses on analyzing sales, revenue, profit, losses, customers, and product performance using Power BI.
 
 
@@ -13,11 +13,10 @@ This project also helped me practice data preparation using Python(Pandas) and d
 the dashboard was built using the following tools and technologies:
 
 Python(Pandas) : Used for correcting date formatting and checking the dataset.
-Power BI : Used to create the interactive dashboard and visualizations.
-DAX (Data Analysis Expressions) : Used to create measures and perform calculations such as Total Revenue, Total P/L, Net Profit
-CSV : Used as the source data file.
-ChatGPT : Used for generating business questions and getting dashboard design inspiration.
-File Format : .pbix for development and .png for dashboard previews.
+📊 Power BI : Used to create the interactive dashboard and visualizations.
+🧠 DAX (Data Analysis Expressions) : Used to create measures and perform calculations such as Total Revenue, Total P/L, Net Profit
+📝 ChatGPT : Used for generating business questions and getting dashboard design inspiration.
+📂 File Format : .pbix for development and .png for dashboard previews.
 
 
 
