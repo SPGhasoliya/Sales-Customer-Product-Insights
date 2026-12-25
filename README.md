@@ -10,13 +10,13 @@ The dashboard aims to identify sales trends, top-performing customers and produc
 This project also helped me practice data preparation using Python(Pandas) and data visualization using Power BI.
 
 
-the dashboard was built using the following tools and technologies:
+the dashboard was built using the following tools and technologies - 
 
-Python(Pandas) : Used for correcting date formatting and checking the dataset.
-📊 Power BI : Used to create the interactive dashboard and visualizations.
-🧠 DAX (Data Analysis Expressions) : Used to create measures and perform calculations such as Total Revenue, Total P/L, Net Profit
-📝 ChatGPT : Used for generating business questions and getting dashboard design inspiration.
-📂 File Format : .pbix for development and .png for dashboard previews.
+👨‍💻 Python(Pandas) : Used for correcting date formatting and checking the dataset.  
+📊 Power BI : Used to create the interactive dashboard and visualizations.  
+🧠 DAX (Data Analysis Expressions) : Used to create measures and perform calculations such as Total Revenue, Total P/L, Net Profit  
+📝 ChatGPT : Used for generating business questions and getting dashboard design inspiration.  
+📂 File Format : .pbix for development and .png for dashboard previews.  
 
 
 
