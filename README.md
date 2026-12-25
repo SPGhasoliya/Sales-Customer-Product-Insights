@@ -11,6 +11,7 @@ This project also helped me practice data preparation using Python(Pandas) and d
 
 
 the dashboard was built using the following tools and technologies:
+
 Python(Pandas) : Used for correcting date formatting and checking the dataset.
 Power BI : Used to create the interactive dashboard and visualizations.
 DAX (Data Analysis Expressions) : Used to create measures and perform calculations such as Total Revenue, Total P/L, Net Profit
