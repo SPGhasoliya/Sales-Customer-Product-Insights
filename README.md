@@ -1,13 +1,13 @@
 # Sales-Customer-Product-Insights
 
-📈 Sales Analytics : Sales-Customer-Product Insights Dashboard
-This Project focuses on analyzing sales, revenue, profit, losses, customers, and product performance using Power BI.
+📈 Sales Analytics : Sales-Customer-Product Insights Dashboard  
+This Project focuses on analyzing sales, revenue, profit, losses, customers, and product performance using Power BI.  
 
 
-The purpose of this Sales Analytics dashboard is to analyze retail sales data and understand business performance through sales, revenue, profit, loss, customer and product analysis.
-The dashboard aims to identify sales trends, top-performing customers and products, order distribution across customer segments, and the relationship between sales and profit.
+The purpose of this Sales Analytics dashboard is to analyze retail sales data and understand business performance through sales, revenue, profit, loss, customer and product analysis.  
+The dashboard aims to identify sales trends, top-performing customers and products, order distribution across customer segments, and the relationship between sales and profit.  
 
-This project also helped me practice data preparation using Python(Pandas) and data visualization using Power BI.
+This project also helped me practice data preparation using Python(Pandas) and data visualization using Power BI.  
 
 
 the dashboard was built using the following tools and technologies - 
